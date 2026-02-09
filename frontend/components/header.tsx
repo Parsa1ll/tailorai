@@ -36,9 +36,11 @@ export function Header() {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-6">
-              AI Tailoring
-            </Button>
+            <Link href="/try-on">
+              <Button className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-6">
+                AI Tailoring
+              </Button>
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}
@@ -79,9 +81,11 @@ export function Header() {
               >
                 Our Heritage
               </Link>
-              <Button className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-full w-full mt-4">
-                AI Tailoring
-              </Button>
+              <Link href="/try-on" onClick={() => setIsOpen(false)}>
+                <Button className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-full w-full mt-4">
+                  AI Tailoring
+                </Button>
+              </Link>
             </div>
           </div>
         )}
